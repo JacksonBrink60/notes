@@ -1,0 +1,15 @@
+GET http://localhost:3000/
+
+###
+POST http://localhost:3000/
+Content-Type: application/json
+
+{
+    "DuckId": 300,
+    "Date": "2/23/2026",
+    "Owner": "Gary",
+    "DuckName": "Gary Jr. The Duck"
+}
+
+###
+DELETE http://localhost:3000/id/300
